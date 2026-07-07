@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="宝藏桐乡——桐乡八宝乡村振兴数字展馆">
+  <title>宝藏桐乡 · 桐乡八宝乡村振兴数字展馆</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">宝</span>
+        <span class="logo-text">宝藏桐乡</span>
+      </a>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#intro" class="nav-link">桐乡介绍</a>
+        <a href="#treasures" class="nav-link">桐乡八宝</a>
+        <a href="#map" class="nav-link">数字地图</a>
+        <a href="#ai-guide" class="nav-link">AI导览</a>
+        <a href="#achievements" class="nav-link">振兴成果</a>
+        <a href="#stats" class="nav-link">数据统计</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <img src="images/banner-bg.svg" alt="" class="hero-bg-img">
+        <div class="hero-gradient"></div>
+        <div class="hero-pattern"></div>
+        <div class="hero-particles" id="heroParticles"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-badge">挑战杯 · 乡村振兴数字展馆</div>
+        <h1 class="hero-title">
+          <span class="title-line">宝藏</span>
+          <span class="title-line title-accent">桐乡</span>
+        </h1>
+        <p class="hero-subtitle">桐乡八宝 · 江南水乡 · 数字传承</p>
+        <p class="hero-desc">以数字科技赋能乡村振兴，沉浸式探索桐乡八大宝藏的文化魅力</p>
+        <div class="hero-actions">
+          <a href="#treasures" class="btn btn-primary">探索八宝</a>
+          <a href="#ai-guide" class="btn btn-outline">AI 数字导览</a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>向下探索</span>
+        <div class="scroll-indicator"><div class="scroll-dot"></div></div>
+      </div>
+      <div class="hero-decoration hero-decoration-left"></div>
+      <div class="hero-decoration hero-decoration-right"></div>
+    </section>
+
+    <section class="section intro" id="intro">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">关于桐乡</span>
+          <h2 class="section-title">鱼米之乡 · 丝绸之府</h2>
+          <p class="section-desc">浙江省嘉兴市下辖县级市，京杭大运河穿境而过，是中国羊毛衫之都、文豪茅盾故乡</p>
+        </div>
+        <div class="intro-grid">
+          <div class="intro-visual">
+            <div class="intro-image-frame">
+              <div class="intro-image-placeholder">
+                <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" class="intro-svg">
+                  <rect width="400" height="300" fill="#E8F2EB"/>
+                  <path d="M50,220 Q100,180 150,200 T250,190 T350,210" stroke="#4A7C59" stroke-width="2" fill="none" opacity="0.5"/>
+                  <rect x="120" y="140" width="60" height="50" fill="#C41E3A" opacity="0.3" rx="4"/>
+                  <rect x="220" y="130" width="50" height="60" fill="#C9A227" opacity="0.3" rx="4"/>
+                  <polygon points="150,140 180,110 210,140" fill="#2D5A3D" opacity="0.4"/>
+                  <polygon points="245,130 270,100 295,130" fill="#2D5A3D" opacity="0.4"/>
+                  <text x="200" y="260" text-anchor="middle" font-size="14" fill="#5C5347" font-family="serif">桐乡 · 江南水乡</text>
+                </svg>
+              </div>
+              <div class="intro-frame-corner tl"></div>
+              <div class="intro-frame-corner tr"></div>
+              <div class="intro-frame-corner bl"></div>
+              <div class="intro-frame-corner br"></div>
+            </div>
+            <div class="intro-stats-mini">
+              <div class="mini-stat"><strong>727</strong><span>平方公里</span></div>
+              <div class="mini-stat"><strong>800+</strong><span>年建县史</span></div>
+              <div class="mini-stat"><strong>3</strong><span>个5A景区</span></div>
+            </div>
+          </div>
+          <div class="intro-content">
+            <h3>千年水乡，数字新生</h3>
+            <p>桐乡位于杭嘉湖平原腹地，自古以"鱼米之乡、丝绸之府"著称。这里孕育了蓝印花布、桐乡花鼓戏等非物质文化遗产，更以乌镇世界互联网大会闻名全球。</p>
+            <p>在乡村振兴战略指引下，桐乡以"八宝"为核心文化IP，融合数字孪生、AI导览、沉浸式体验等前沿技术，打造全新的乡村文化数字展馆。</p>
+            <ul class="intro-features">
+              <li><span class="feature-icon">🌾</span><div><strong>农业强县</strong><p>全国粮食生产先进县，杭白菊之乡</p></div></li>
+              <li><span class="feature-icon">🏛️</span><div><strong>文化名城</strong><p>茅盾故里，丰子恺漫画之乡</p></div></li>
+              <li><span class="feature-icon">💻</span><div><strong>数字先锋</strong><p>世界互联网大会永久举办地</p></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section treasures" id="treasures">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">核心展区</span>
+          <h2 class="section-title">桐乡八宝</h2>
+          <p class="section-desc">八大文化宝藏，承载桐乡千年记忆与当代活力</p>
+        </div>
+        <div class="treasures-grid" id="treasuresGrid"></div>
+      </div>
+    </section>
+
+    <section class="section map-section" id="map">
+      <div class="container">
+        <div class="map-wrapper">
+          <div class="map-content">
+            <span class="section-tag">空间导航</span>
+            <h2 class="section-title">数字地图</h2>
+            <p class="map-desc">基于 GIS 数字孪生技术，全景呈现桐乡八宝空间分布。点击地图标记，即可查看对应宝藏详情。</p>
+            <ul class="map-features">
+              <li>🗺️ 交互式数字地图</li>
+              <li>📍 八宝精准定位</li>
+              <li>🚶 虚拟漫游路线</li>
+              <li>📱 多端同步体验</li>
+            </ul>
+            <div class="map-legend">
+              <span class="legend-item"><i class="legend-dot red"></i>宝藏标记</span>
+              <span class="legend-item"><i class="legend-dot gold"></i>当前选中</span>
+            </div>
+          </div>
+          <div class="map-visual">
+            <div class="map-placeholder" id="mapContainer">
+              <div class="map-grid"></div>
+              <svg class="map-outline" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+                <path d="M80,60 L220,50 L260,120 L240,200 L180,240 L100,220 L60,140 Z" fill="rgba(74,124,89,0.15)" stroke="rgba(74,124,89,0.4)" stroke-width="2"/>
+              </svg>
+              <div id="mapPins"></div>
+              <div class="map-center-label">桐乡市</div>
+              <div class="map-info-panel" id="mapInfoPanel">
+                <p class="map-info-title" id="mapInfoTitle">点击标记探索</p>
+                <p class="map-info-desc" id="mapInfoDesc">选择地图上的标记查看宝藏详情</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ai-guide" id="ai-guide">
+      <div class="container">
+        <div class="ai-wrapper">
+          <div class="ai-visual">
+            <div class="ai-avatar-ring">
+              <div class="ai-avatar"><span>AI</span></div>
+            </div>
+            <div class="ai-wave">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <p class="ai-status" id="aiStatus">小桐在线 · 随时为您服务</p>
+          </div>
+          <div class="ai-content">
+            <span class="section-tag">智能服务</span>
+            <h2 class="section-title">AI 数字导览</h2>
+            <p class="ai-desc">搭载智能导览助手「小桐」，为您提供个性化讲解与互动问答。试试下方快捷问题，或直接输入您想了解的内容。</p>
+            <div class="ai-chat-box" id="aiChatBox">
+              <div class="ai-chat-messages" id="aiChatMessages"></div>
+              <div class="ai-quick-btns" id="aiQuickBtns">
+                <button class="quick-btn" data-q="介绍一下乌镇">🏘️ 乌镇</button>
+                <button class="quick-btn" data-q="濮院羊毛衫">🌿 濮院</button>
+                <button class="quick-btn" data-q="杭白菊">🌼 杭白菊</button>
+                <button class="quick-btn" data-q="乡村振兴成果">🌾 振兴成果</button>
+              </div>
+              <div class="ai-chat-input">
+                <input type="text" id="aiInput" placeholder="问我关于桐乡的任何问题..." maxlength="200">
+                <button class="btn btn-primary ai-send-btn" id="aiSendBtn">发送</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section achievements" id="achievements">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag">振兴实践</span>
+          <h2 class="section-title">乡村振兴成果</h2>
+          <p class="section-desc">数字赋能、文化引领、产业兴旺的桐乡实践</p>
+        </div>
+        <div class="achievements-grid">
+          <article class="achievement-card">
+            <div class="achievement-year">2024</div>
+            <h3>数字乡村试点</h3>
+            <p>入选浙江省数字乡村试点县，建成智慧农业示范园 12 个，数字化覆盖率超 85%</p>
+          </article>
+          <article class="achievement-card">
+            <div class="achievement-year">2023</div>
+            <h3>文化产业升级</h3>
+            <p>乌镇戏剧节、互联网大会等品牌活动带动文旅收入突破 200 亿元</p>
+          </article>
+          <article class="achievement-card">
+            <div class="achievement-year">2022</div>
+            <h3>非遗活态传承</h3>
+            <p>蓝印花布、花鼓戏等 8 项非遗数字化建档，建立线上传承数据库</p>
+          </article>
+          <article class="achievement-card">
+            <div class="achievement-year">2021</div>
+            <h3>共同富裕示范</h3>
+            <p>农村居民人均可支配收入达 4.8 万元，位列全国县域前列</p>
+          </article>
+        </div>
+        <div class="achievements-timeline">
+          <div class="timeline-progress" id="timelineProgress"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats" id="stats">
+      <div class="container">
+        <div class="section-header center light">
+          <span class="section-tag">数据概览</span>
+          <h2 class="section-title">数字桐乡 · 一目了然</h2>
+          <p class="section-desc">用数据讲述桐乡乡村振兴的生动故事</p>
+        </div>
+        <div class="stats-grid" id="statsGrid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo"><span class="logo-icon">宝</span><span>宝藏桐乡</span></div>
+          <p>桐乡八宝乡村振兴数字展馆<br>以数字科技传承江南水乡文化</p>
+        </div>
+        <div class="footer-links">
+          <h4>快速导航</h4>
+          <a href="#intro">桐乡介绍</a>
+          <a href="#treasures">桐乡八宝</a>
+          <a href="#map">数字地图</a>
+          <a href="#ai-guide">AI 导览</a>
+        </div>
+        <div class="footer-links">
+          <h4>项目信息</h4>
+          <a href="#">关于我们</a>
+          <a href="#">挑战杯作品</a>
+          <a href="#">联系我们</a>
+        </div>
+        <div class="footer-contact">
+          <h4>联系方式</h4>
+          <p>📍 浙江省嘉兴市桐乡市</p>
+          <p>📧 contact@baozangtongxiang.cn</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 宝藏桐乡 · 桐乡八宝乡村振兴数字展馆 | 挑战杯参赛作品</p>
+        <p class="footer-tech">HTML · CSS · JavaScript 原生构建</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="treasureModal">
+      <button class="modal-close" id="modalClose" aria-label="关闭">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="data/treasures.js"></script>
+  <script src="data/stats.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
